@@ -19,4 +19,7 @@ Llama 4 Maverick 400B দিয়ে বাংলা খবর বানায�
 - Forge, Confluence, Rovo AI, JavaScript
 
 ## 🏆 Accomplishments
-কয়েক সেকেন্ডে পুরা খবর বানাইতে পারে।
+কয়েক সেকেন্ডে পুরা খবর বানাইতে পারে।## 📱 Follow SHTV24
+
+📺 YouTube: https://www.youtube.com/@SHTV24NEWSBD
+👍 Facebook: https://www.facebook.com/SHTV24NEWSBD
